@@ -1,0 +1,6 @@
+train: C:\Users\Haz\Documents\projects\traffic management\Vehicle Detection.v3i.yolov8\train\images
+val: C:\Users\Haz\Documents\projects\traffic management\Vehicle Detection.v3i.yolov8\valid\images
+test: C:\Users\Haz\Documents\projects\traffic management\Vehicle Detection.v3i.yolov8\test\images
+
+nc: 8
+names: ['Bike', 'Bus', 'Car', 'Ebike', 'Jeep', 'Motor', 'Tricycle', 'Truck']

@@ -1,0 +1,7 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large local input video (excluded from repository)
+video.mp4
